@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karthik The Great | Gamer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Orbitron', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #000000, #0f172a);
+  color: white;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: black;
+}
+
+header h1 {
+  color: orange;
+}
+
+/* NAV */
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: orange;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: url('https://wallpaperaccess.com/full/3306578.jpg') no-repeat center/cover;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 50px;
+  text-shadow: 0 0 15px orange;
+}
+
+.hero span {
+  color: orange;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+/* BUTTON */
+.btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: orange;
+  border: none;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: red;
+}
+
+/* SECTION */
+section {
+  padding: 60px 50px;
+}
+
+/* CARDS */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid orange;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px orange;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: black;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🔥 KARTHIK</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#games">Gameplay</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>I am <span>KARTHIK THE GREAT 😎</span></h2>
+  <p>🔥 Free Fire Pro Player | Clutch Master | Rank Pusher 🔥</p>
+  <button class="btn">Watch My Gameplay</button>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am KARTHIK THE GREAT, a passionate Free Fire player known for clutch plays and rank pushing. 
+    I dominate battles with strategy, speed, and precision. Gaming is not just a hobby — it's my passion 🔥
+  </p>
+</section>
+
+<section id="games">
+  <h2>My Gameplay Highlights</h2>
+  <div class="projects">
+
+    <div class="card">
+      <h3>Heroic Rank Push</h3>
+      <p>Reached Heroic tier with consistent high-kill matches.</p>
+    </div>
+
+    <div class="card">
+      <h3>1v4 Clutch</h3>
+      <p>Won intense 1v4 situations with smart tactics and aim.</p>
+    </div>
+
+    <div class="card">
+      <h3>Squad Dominator</h3>
+      <p>Led team victories with coordination and aggressive gameplay.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: yourmail@gmail.com</p>
+  <p>YouTube | Instagram | Discord</p>
+</section>
+
+<footer>
+  <p>© 2026 KARTHIK THE GREAT 🔥</p>
+</footer>
+
+</body>
+</html>
